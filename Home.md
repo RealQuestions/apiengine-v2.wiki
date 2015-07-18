@@ -5,6 +5,6 @@ This repository is the focus point for all development of the v2 of the [RealQue
 
 To know more about what we are about and what we do, [visit our about page] (https://realquestions.net.au/content/about-us) 
 
-The new engine is sports a micro service architecture. Code for both the engine and supporting infrastructure will be residing in this and other repositories, as we progress.
+The new engine sports a micro-services type architecture now. Code for both the engine and supporting infrastructure will be residing in this and other repositories, as we progress, and yes, documentation to follow that as well.
 
 **Currently this is a placeholder only** while we get things ready from our end ;)
