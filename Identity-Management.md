@@ -5,4 +5,4 @@ Designed to make managing user identity in cloud-based applications and services
 
 [Current version] (https://tools.ietf.org/html/draft-ietf-scim-api-19)
 
-Implementation will need to be PHP/Python scripts to fit into our new architecture. 
+Implementation will need to be PHP/Python scripts to fit into our new architecture running off a Graphing storage engine. 
